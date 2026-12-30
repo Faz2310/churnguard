@@ -33,7 +33,7 @@ jobs:
       - name: Build static site
         working-directory: ./frontend
         env:
-          NEXT_PUBLIC_API_URL: https://churnguard-api.onrender.com
+          NEXT_PUBLIC_API_URL: https://churnguard-api-d9p6.onrender.com
         run: npm run build
 
       - name: Upload artifact
