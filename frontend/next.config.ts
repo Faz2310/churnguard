@@ -1,14 +1,5 @@
 import type { NextConfig } from "next";
 
-const repoName = "/churnguard";
-
-const nextConfig: NextConfig = {
-  output: "export",
-  basePath: repoName,
-  assetPrefix: repoName,
-  images: {
-    unoptimized: true,
-  },
-};
+const nextConfig: NextConfig = {};
 
 export default nextConfig;
